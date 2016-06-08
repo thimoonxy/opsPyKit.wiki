@@ -1,4 +1,4 @@
-Welcome to the opsPyKit wiki!
+#Welcome to the opsPyKit wiki!
 
 > This Kill includes useful python scripts for ops routine work.
 
@@ -11,10 +11,12 @@ Queried 8.8.8.8:
 AS      | IP               | AS Name
 15169   | 8.8.8.8          | GOOGLE - Google Inc., US
 ```
-> It's simply querying [v4.whois.cymru.com](v4.whois.cymru.com)
+
+> It's simply querying [cymru.com](v4.whois.cymru.com)
 
 ### My pub IP checking
 > Just run the script directly, it'll check your outbond put ip and shows location, ISP, pub IP info in the output
+
 e.g.
 ```
 [c:\~]$ myip.py 
